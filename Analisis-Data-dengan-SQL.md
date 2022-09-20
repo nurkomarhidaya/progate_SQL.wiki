@@ -13,6 +13,9 @@ Database mengelola data didalam tabel seperti gambar dikiri. Secara vertikal, da
 # Tabel untuk Pelajaran ini
 Untuk pelajaran ini, kita akan menggunakan tabel bernama purchases yang berisi data tentang pesanan belanja yang dibuat oleh karakter-karakter Progate. Mari kita lihat lebih detail melalui latihan dihalaman berikutnya.
 
+![image](https://user-images.githubusercontent.com/36031213/191154573-a3f45b3f-3d44-4ea1-8b4a-fd740b04054a.png)
+
+
 ![image](https://user-images.githubusercontent.com/36031213/191151627-c64b5039-aa7d-4a80-b1e2-61704027ff5e.png)
 
 ![image](https://user-images.githubusercontent.com/36031213/191151825-6d8f1f85-ca9a-4124-8111-9fe74c401c89.png)
