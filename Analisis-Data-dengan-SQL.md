@@ -57,3 +57,6 @@ Jika Anda ingin mendapatkan data dari semua kolom dalam tabel, gunakan simbol ( 
 # Exercise1.sql dan Exercise1.sql
 ![image](https://user-images.githubusercontent.com/36031213/191156144-dbfa745b-1da0-4185-a629-59d2bc994c90.png)
 
+# Mendapatkan Baris Tertentu
+![image](https://user-images.githubusercontent.com/36031213/191156354-2c4610a8-ed2a-4a39-a8d1-5676214fdaa9.png)
+
