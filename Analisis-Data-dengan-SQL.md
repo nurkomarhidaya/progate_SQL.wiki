@@ -17,3 +17,7 @@ Untuk pelajaran ini, kita akan menggunakan tabel bernama purchases yang berisi d
 
 ![image](https://user-images.githubusercontent.com/36031213/191151825-6d8f1f85-ca9a-4124-8111-9fe74c401c89.png)
 
+# Apa itu Kueri?
+
+![image](https://user-images.githubusercontent.com/36031213/191151934-1b7e6c26-8417-496d-b93d-ff34b4e95b4f.png)
+
