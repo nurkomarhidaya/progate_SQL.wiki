@@ -52,4 +52,8 @@ Jika Anda ingin mengambil data dari beberapa kolom, gunakan koma untuk memisahka
 # Memilih dari Semua Kolom
 Jika Anda ingin mendapatkan data dari semua kolom dalam tabel, gunakan simbol ( * ).
 
+![image](https://user-images.githubusercontent.com/36031213/191155545-9ebc78a5-a69f-4b14-9b5d-278dfd8757a8.png)
+
+# Exercise1.sql dan Exercise1.sql
+![image](https://user-images.githubusercontent.com/36031213/191156144-dbfa745b-1da0-4185-a629-59d2bc994c90.png)
 
