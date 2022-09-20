@@ -46,5 +46,7 @@ Untuk "mengakhiri" statement SQL, berikan titik koma di akhir statement tersebut
 Jika Anda ingin mengambil data dari beberapa kolom, gunakan koma untuk memisahkan setiap nama kolom, seperti dibawah ini.
 ![image](https://user-images.githubusercontent.com/36031213/191153671-0fb2f882-76d6-4e22-87de-78c759dbb288.png)
 
+# Memilih dari Semua Kolom
+Jika Anda ingin mendapatkan data dari semua kolom dalam tabel, gunakan simbol *****.
 
 
