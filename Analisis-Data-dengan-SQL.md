@@ -39,6 +39,12 @@ Untuk "mengakhiri" statement SQL, berikan titik koma di akhir statement tersebut
 # Exercise1.sql - Exercise2.sql
 ![image](https://user-images.githubusercontent.com/36031213/191153351-48af8894-bef0-4885-8d29-9972fc764fb7.png)
 
+# Memilih Banyak Kolom
+![image](https://user-images.githubusercontent.com/36031213/191153549-fcf985e1-9396-4b1d-b1b4-03c1fd59c8c9.png)
+
+# Mengambil Data dari Beberapa Kolom
+Jika Anda ingin mengambil data dari beberapa kolom, gunakan koma untuk memisahkan setiap nama kolom, seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/36031213/191153671-0fb2f882-76d6-4e22-87de-78c759dbb288.png)
 
 
 
