@@ -21,3 +21,24 @@ Untuk pelajaran ini, kita akan menggunakan tabel bernama purchases yang berisi d
 
 ![image](https://user-images.githubusercontent.com/36031213/191151934-1b7e6c26-8417-496d-b93d-ff34b4e95b4f.png)
 
+# SELECT
+Dalam SQL, kita menggunakan klausa SELECT untuk mendapatkan data dari database. SELECT digunakan untuk memilih dan mengakses kolom data yang ingin anda olah.
+
+![image](https://user-images.githubusercontent.com/36031213/191152322-2df95c0d-8301-45ef-9047-33c23dfb3555.png)
+
+# FROM
+Biasanya setiap database terdiri dari beberapa tabel. Karena inilah, kita harus menggunakan klausa FROM untuk memilih salah satu tabel tersebut. Dengan menggunakan SELECT & FROM, maka kita dapat secara spesifik memilih kolom tertentu dari tabel tertentu untuk diakses dan diolah.
+
+![image](https://user-images.githubusercontent.com/36031213/191152667-996fcd94-6271-424a-927b-7f1b71aaaafa.png)
+
+# Menyelesaikan Kueri SQL
+Untuk "mengakhiri" statement SQL, berikan titik koma di akhir statement tersebut. Anda dapat menulis statement SQL dalam satu baris, tapi agar mudah dibaca, gunakan baris baru untuk setiap pernyataan klausa-nya. SQL tidak case-sensitive, Anda bebas untuk menggunakan huruf besar atau kecil, tetapi kami sarankan agar Anda mengikuti format penulisan seperti gambar dibawah.
+
+![image](https://user-images.githubusercontent.com/36031213/191152949-66ad6075-061c-4fb1-9f3b-d0e8d8e2bdac.png)
+
+# Exercise1.sql - Exercise2.sql
+![image](https://user-images.githubusercontent.com/36031213/191153351-48af8894-bef0-4885-8d29-9972fc764fb7.png)
+
+
+
+
