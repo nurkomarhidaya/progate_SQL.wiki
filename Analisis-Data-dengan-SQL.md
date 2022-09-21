@@ -68,9 +68,15 @@ Untuk mendapatkan baris tertentu, gunakan klausa **WHERE**. Sampai disini, kita 
 # WHERE (lanjutan)
 Gunakan tanda = seperti contoh di bawah ini untuk menunjukkan baris mana yang ingin Anda ambil dari tabel dalam database
 
-![image](https://user-images.githubusercontent.com/36031213/191392867-f8433d73-9f12-4c68-b5d1-b8671d9b32a2.png) ![image](https://user-images.githubusercontent.com/36031213/191392835-eeec658d-4a3e-4c63-a20a-7b254903efdd.png)
+![image](https://user-images.githubusercontent.com/36031213/191392867-f8433d73-9f12-4c68-b5d1-b8671d9b32a2.png) 
+![image](https://user-images.githubusercontent.com/36031213/191392835-eeec658d-4a3e-4c63-a20a-7b254903efdd.png)
 
+# Mengambil Baris "Makanan"
+Disini kita akan belajar cara mendapatkan baris yang nilai kolom "category"-nya adalah "makanan". Jangan lupa akan peraturan jenis data dalam SQL. Data berbentuk teks seperti "makanan"_ harus dimasukkan dalam tanda kutip_. Kita akan belajar tentang jenis data yang lain dalam pelajaran selanjutnya.
 
+![image](https://user-images.githubusercontent.com/36031213/191393732-db4687f2-fde6-4178-a915-63d6db70d786.png)
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191393813-28465b4c-310d-442f-ad18-91db5ff06caa.png)
 
-
+![image](https://user-images.githubusercontent.com/36031213/191394107-0caf12fc-6357-4e56-b15b-1b71e6820c9c.png)
