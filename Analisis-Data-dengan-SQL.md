@@ -204,3 +204,16 @@ Untuk mendapatkan baris dimana kolom tertentu berisi atau tidak berisi NULL, kam
 # Operator AND
 Dengan menggunakan AND, kita bisa menentukan beberapa kondisi atau syarat untuk klausa WHERE. Gunakan struktur "WHERE kondisi1 AND kondisi2" untuk mencari baris yang memenuhi kedua kondisi.
 ![image](https://user-images.githubusercontent.com/36031213/191400878-51963828-914c-4eda-874a-7b4223a9b3a1.png)
+
+# Operator OR
+Seperti operator **AND**, operator **OR** dapat digunakan di kueri SQL untuk memasukkan beberapa kondisi. Gunakan struktur "WHERE kondisi1 OR kondisi2" untuk mencari baris yang memenuhi salah satu kondisi (atau keduanya).
+![image](https://user-images.githubusercontent.com/36031213/191401452-3e458ffa-a36d-4c28-b68c-462949e0dd12.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191401511-90dd8242-14ca-4ce8-9e51-9e0196865ac0.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191401823-b0c958a2-77c7-46ff-ba74-8c8b27b9c0c1.png)
+![image](https://user-images.githubusercontent.com/36031213/191401863-5908442d-c1fb-4333-972b-6563d7070020.png)
+
+
+
