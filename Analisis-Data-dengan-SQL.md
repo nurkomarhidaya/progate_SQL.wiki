@@ -140,3 +140,22 @@ Saat ingin menampilkan baris yang berisi karakter tertentu, gunakan operator **L
 # Wildcard
 Untuk menggunakan operator **LIKE**, Anda harus belajar tentang **wildcard**. Dalam dunia pemrograman, "wildcard" adalah _simbol untuk menggantikan satu / beberapa karakter dalam sebuah string_. Simbol wildcard (%) dapat digunakan dengan operator **LIKE**. Berikut ini adalah contoh menggunakan wildcard untuk menampilkan semua baris yang berisi "puding" di kolom "name".
 ![image](https://user-images.githubusercontent.com/36031213/191396055-7b7117b3-2892-427f-a110-27912363f5e9.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191397066-e5204a75-4bc2-460e-b557-ba11b9c671c0.png)
+![image](https://user-images.githubusercontent.com/36031213/191397092-f46df626-c65d-4682-85c8-7e32bdd7c258.png)
+
+# Menggunakan LIKE dengan Wildcard
+![image](https://user-images.githubusercontent.com/36031213/191397151-34f89d72-f178-45db-85ed-2fce50ab3658.png)
+
+# Pencarian Prefiks
+Wildcard bisa digunakan di awal dan akhir sebuah string. Seperti di bawah ini, wildcard "puding%" bisa digunakan untuk mencari "puding" dan semua nilai di database yang diawali dengan "puding" (lihat contoh dibawah). Pencarian ini disebut pencarian prefiks.
+![image](https://user-images.githubusercontent.com/36031213/191397239-a2a22395-68bc-4b76-a748-5ea857edec7f.png)
+
+# Pencarian Postfiks
+Kamu juga bisa mencari nilai-nilai dengan akhir string tertentu, misalnya "%puding" (lihat contoh dibawah ini). Semua nilai yang diakhiri dengan string "puding" akan ditampilkan. Pencarian semacam ini disebut **pencarian postfiks**.
+![image](https://user-images.githubusercontent.com/36031213/191397341-1c8a2f50-4b8d-43cd-95ba-66c0961319ba.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191397410-7b9aa6f1-8bbf-4db2-81d5-bd6113e67002.png)
+
