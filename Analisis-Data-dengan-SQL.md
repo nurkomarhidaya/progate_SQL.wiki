@@ -192,3 +192,10 @@ Untuk memilih baris yang berisi nilai NULL dikolom tertentu, gunakan IS NULL. Se
 Sebaliknya, **IS NOT NULL** dapat digunakan untuk menampilkan baris yang tidak berisi nilai NULL untuk kolom tertentu.
 ![image](https://user-images.githubusercontent.com/36031213/191399832-10764e33-e8aa-4e12-996f-838b2c73811a.png)
 
+# Membandingkan Nilai dengan NULL
+Untuk mendapatkan baris dimana kolom tertentu berisi atau tidak berisi NULL, kamu tidak dapat menggunakan operator =. Hati-hati jangan sampai melakukan kesalahan ini.
+![image](https://user-images.githubusercontent.com/36031213/191399927-07f3b4e0-d6c4-4bc8-8471-d785a4f5d577.png)
+![image](https://user-images.githubusercontent.com/36031213/191400335-633e47bc-83f1-47f5-9da9-cc222d877034.png)
+![image](https://user-images.githubusercontent.com/36031213/191400365-974ca31b-c0fc-408b-b1e7-19d87a96fe96.png)
+
+
