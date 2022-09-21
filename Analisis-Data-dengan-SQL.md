@@ -111,6 +111,25 @@ Kita harus mempertimbangkan berbagai karakteristik setiap jenis data. Tapi, untu
 ![image](https://user-images.githubusercontent.com/36031213/191394928-c0b3afff-9cbf-44cc-960e-bbcde9fd2f92.png)
 ![image](https://user-images.githubusercontent.com/36031213/191394948-3ba2c178-6ee9-4534-a44e-d1d2c3e4c531.png)
 
+# Menampilkan Data Dengan Harga "$10 atau lebih"
+![image](https://user-images.githubusercontent.com/36031213/191395009-127be200-3b95-43d0-9b87-5f00221f95ae.png)
+![image](https://user-images.githubusercontent.com/36031213/191395023-24494d8b-5022-41ee-8891-2f09b52efc7b.png)
+
+# Operator Perbandingan
+Selain tanda =, terdapat simbol lain yang dapat digunakan dalam klausa **WHERE**. Mereka disebut operator perbandingan. Seperti operator **lebih dari** dan **kurang dari** pada gambar dikiri bawah. Dengan ini, Anda dapat membuat kondisi seperti "jika kolom harga lebih dari atau sama dengan $10" untuk menampilkan baris dengan data yang sesuai
+
+![image](https://user-images.githubusercontent.com/36031213/191395193-e938d73d-36e3-43f1-89dd-ab28d195edf8.png)
+
+# Operator Perbandingan (lanjutan)
+Selain data angka didalam kolom "price", operator perbandingan dapat digunakan pada jenis data "tanggal" seperti pada kolom "purchased_at". Jangan lupa gunakan tanda kutip untuk nilai tanggalnya!
+![image](https://user-images.githubusercontent.com/36031213/191395306-d478a81f-260c-4ab2-83c1-fd0b3263b9d1.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191395564-29414cc5-dd9f-4b0c-a057-a984a7ec3e3b.png)
+![image](https://user-images.githubusercontent.com/36031213/191395584-22f03a94-7648-48ab-a077-1ac50c5b2b23.png)
+![image](https://user-images.githubusercontent.com/36031213/191395613-dbc24c45-77f2-4cb8-8659-a38dec9bb68c.png)
+
+
 
 
 
