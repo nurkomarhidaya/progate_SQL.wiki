@@ -228,3 +228,36 @@ Dalam SQL, kamu bisa mengurutkan baris menggunakan **ORDER BY**. Kamu juga bisa 
 **ORDER BY** memerlukan method untuk mengurutkan data secara "menurun (DESC)" atau "menaik (ASC)". Urutan naik akan meletakkan nilai terkecil terlebih dahulu. Sedangkan urutan turun akan meletakkan nilai terbesar terlebih dahulu. Dalam code SQL, **ASC** digunakan untuk "ascending (menaik)" sedangkan **DESC** digunakan untuk "descending (menurun)".
 ![image](https://user-images.githubusercontent.com/36031213/191404219-2da2752c-02da-4cb0-9b0e-fd373c39c258.png)
 
+# ORDER BY (2)
+Jika menuliskan **ORDER BY** di akhir sebuah statement SQL, hasil akan diurutkan seperti contoh di bawah ini.
+![image](https://user-images.githubusercontent.com/36031213/191404356-07b936e8-33bb-401a-aeef-18fce5ff00e2.png)
+
+# ORDER BY (3)
+karena **ORDER BY** digunakan diakhir statement SQL, **ORDER BY** dapat digunakan dengan klausa WHERE seperti gambar dibawah.
+![image](https://user-images.githubusercontent.com/36031213/191406479-a9173241-ff9d-46ef-a54d-21693adc94a4.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191406795-f05fae1a-b762-4584-a485-f0c15f7823f0.png)
+![image](https://user-images.githubusercontent.com/36031213/191406827-cb4e9342-1025-4b54-9b75-6d44d270ddb4.png)
+![image](https://user-images.githubusercontent.com/36031213/191406840-cc5af7d6-8ab4-4856-ab3a-3015a95e373e.png)
+
+# Hanya Menampilkan Baris yang Diperlukan
+![image](https://user-images.githubusercontent.com/36031213/191406884-34c7d453-f388-4be6-bcfc-6e13de86cde0.png)
+
+# LIMIT (1)
+Untuk menentukan "jumlah maksimum hasil" tertentu, gunakan **LIMIT**.
+Lihat cara kerjanya pada contoh di bawah ini.
+
+![image](https://user-images.githubusercontent.com/36031213/191406984-b2163e63-ca67-481f-8476-abd50e70753c.png)
+
+# LIMIT (2)
+Seperti **ORDER BY, LIMIT** digunakan di akhir sebuah kueri SQL.
+Jadi, kamu bisa menggunakannya untuk membatasi jumlah hasil.
+
+![image](https://user-images.githubusercontent.com/36031213/191407095-d0cb92a7-527e-47ce-9ec4-d6d457dd064b.png)
+
+# LIMIT (3)
+Selain itu, seperti ORDER BY, LIMIT juga bisa digunakan bersamaan dengan klausa WHERE.
+![image](https://user-images.githubusercontent.com/36031213/191408097-9d735a4f-3a33-40be-acc3-ee2b28a6288f.png)
+
+
