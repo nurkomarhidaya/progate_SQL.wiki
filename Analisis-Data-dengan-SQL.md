@@ -68,6 +68,10 @@ Untuk mendapatkan baris tertentu, gunakan klausa **WHERE**. Sampai disini, kita 
 # WHERE (lanjutan)
 Gunakan tanda = seperti contoh di bawah ini untuk menunjukkan baris mana yang ingin Anda ambil dari tabel dalam database
 
+![image](https://user-images.githubusercontent.com/36031213/191392867-f8433d73-9f12-4c68-b5d1-b8671d9b32a2.png)
+![image](https://user-images.githubusercontent.com/36031213/191392835-eeec658d-4a3e-4c63-a20a-7b254903efdd.png)
+
+
 
 
 
