@@ -198,4 +198,9 @@ Untuk mendapatkan baris dimana kolom tertentu berisi atau tidak berisi NULL, kam
 ![image](https://user-images.githubusercontent.com/36031213/191400335-633e47bc-83f1-47f5-9da9-cc222d877034.png)
 ![image](https://user-images.githubusercontent.com/36031213/191400365-974ca31b-c0fc-408b-b1e7-19d87a96fe96.png)
 
+# Mencari Makanan Guru Domba
+![image](https://user-images.githubusercontent.com/36031213/191400810-377d33eb-bc81-4b0b-9a10-517afce614af.png)
 
+# Operator AND
+Dengan menggunakan AND, kita bisa menentukan beberapa kondisi atau syarat untuk klausa WHERE. Gunakan struktur "WHERE kondisi1 AND kondisi2" untuk mencari baris yang memenuhi kedua kondisi.
+![image](https://user-images.githubusercontent.com/36031213/191400878-51963828-914c-4eda-874a-7b4223a9b3a1.png)
