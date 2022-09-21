@@ -176,6 +176,19 @@ Untuk menampilkan baris yang tidak memiliki nilai tertentu, gunakan operator **N
 ![image](https://user-images.githubusercontent.com/36031213/191399412-2ac2ea0d-9363-482c-b0d4-85d6b25f79eb.png)
 ![image](https://user-images.githubusercontent.com/36031213/191399438-a8f37f44-8ab9-4457-9fbc-05eac7ed8931.png)
 
+# Baris dengan Kolom NULL
+![image](https://user-images.githubusercontent.com/36031213/191399512-01b53782-c5a7-4589-8653-6b2f0dcee69a.png)
 
+# Apa itu NULL?
+![image](https://user-images.githubusercontent.com/36031213/191399565-588b1c8f-9879-48af-bc83-39227d1f23d9.png)
+![image](https://user-images.githubusercontent.com/36031213/191399617-02707cdc-b472-428a-bf85-d5270261a431.png)
 
+# Menampilkan Baris dengan Nilai NULL
+Untuk memilih baris yang berisi nilai NULL dikolom tertentu, gunakan IS NULL. Sebagai contoh di bawah ini, dengan kondisi misalnya "WHERE column_name IS NULL" kita bisa mencari baris dimana kolomnya bernilai NULL. Ini berguna disituasi dimana kita mau mencari kolom yang kita lewatkan tanpa sengaja.
+
+![image](https://user-images.githubusercontent.com/36031213/191399741-bce78d08-1345-404f-a60e-0aaf9395345d.png)
+
+# Menampilkan Baris Tanpa Nilai NULL
+Sebaliknya, **IS NOT NULL** dapat digunakan untuk menampilkan baris yang tidak berisi nilai NULL untuk kolom tertentu.
+![image](https://user-images.githubusercontent.com/36031213/191399832-10764e33-e8aa-4e12-996f-838b2c73811a.png)
 
