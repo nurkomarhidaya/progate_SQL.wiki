@@ -219,4 +219,12 @@ Seperti operator **AND**, operator **OR** dapat digunakan di kueri SQL untuk mem
 ![image](https://user-images.githubusercontent.com/36031213/191402168-99f9f7ed-1b2c-4148-8165-bb1519585980.png)
 ![image](https://user-images.githubusercontent.com/36031213/191402198-fc1157f5-bda0-49de-8a12-bada37c89e62.png)
 
+# ORDER BY (1)
+Dalam SQL, kamu bisa mengurutkan baris menggunakan **ORDER BY**. Kamu juga bisa memilih kolom tertentu yang ingin kamu urutkan, seperti contoh berikut ini. Kamu juga harus menentukan bagaimana cara pengurutannya di bagian akhir kueri.
+
+![image](https://user-images.githubusercontent.com/36031213/191404018-95775755-efff-40df-a46f-baf769788f8e.png)
+
+# Urutan Naik & Turun
+**ORDER BY** memerlukan method untuk mengurutkan data secara "menurun (DESC)" atau "menaik (ASC)". Urutan naik akan meletakkan nilai terkecil terlebih dahulu. Sedangkan urutan turun akan meletakkan nilai terbesar terlebih dahulu. Dalam code SQL, **ASC** digunakan untuk "ascending (menaik)" sedangkan **DESC** digunakan untuk "descending (menurun)".
+![image](https://user-images.githubusercontent.com/36031213/191404219-2da2752c-02da-4cb0-9b0e-fd373c39c258.png)
 
