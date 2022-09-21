@@ -78,5 +78,39 @@ Disini kita akan belajar cara mendapatkan baris yang nilai kolom "category"-nya 
 
 # Penerapan
 ![image](https://user-images.githubusercontent.com/36031213/191393813-28465b4c-310d-442f-ad18-91db5ff06caa.png)
-
 ![image](https://user-images.githubusercontent.com/36031213/191394107-0caf12fc-6357-4e56-b15b-1b71e6820c9c.png)
+
+# Beberapa Kolom dengan Kondisi
+![image](https://user-images.githubusercontent.com/36031213/191394207-e7393b45-ef51-4699-b09f-57511a61593d.png)
+
+# Jenis Data
+Ada peraturan menyimpan data di dalam database, namanya **jenis data**. Hal ini digunakan untuk menyatakan berbagai jenis data seperti teks (string), angka (integer/number), dan bahkan tanggal (date).
+
+![image](https://user-images.githubusercontent.com/36031213/191394284-c9fada6a-6bac-4798-a204-d757cccfca20.png)
+
+# Jenis Data (lanjutan)
+Setiap kolom dalam tabel memiliki jenis data yang berbeda. Jenis data tabel yang akan digunakan dalam pelajaran ini dapat dilihat dari gambar dibawah ini
+![image](https://user-images.githubusercontent.com/36031213/191394336-47f49c8d-c110-487a-b010-0bfdd0388f45.png)
+
+# Data Angka
+Mari kita coba menulis kueri untuk menampilkan semua baris yang memenuhi syarat "produk dengan harga $10". Harga dalam kolom "price" disimpan sebagai jenis data integer. Ingatlah, untuk jenis data angka/integer _Anda tidak perlu menggunakan tanda petik_.
+
+![image](https://user-images.githubusercontent.com/36031213/191394562-70af2450-cb9a-4fc5-bf7e-680cb5047477.png)
+
+# Data Tanggal
+Selanjutnya, kita akan menampilkan baris dengan tanggal "2018-10-10". Data dalam kolom "purchased_at" disimpan sebagai jenis data "tanggal". Untuk jenis data tanggal, _diperlukan tanda kutip_. Jadi, jangan lupa menulis tanda kutip pada setiap penulisan nilai data tanggal!
+![image](https://user-images.githubusercontent.com/36031213/191394661-1a91ddb5-e895-4915-9986-930bec43736a.png)
+
+# Tinjauan Ulang Jenis Data
+Kita harus mempertimbangkan berbagai karakteristik setiap jenis data. Tapi, untuk pelajaran ini, Anda hanya perlu mengingat 3 jenis data seperti yang ditampilkan dalam gambar dibawah.
+![image](https://user-images.githubusercontent.com/36031213/191394708-7b31243a-52d8-4c14-8f24-076bf866227f.png)
+
+# Terapan
+![image](https://user-images.githubusercontent.com/36031213/191394749-030709ff-e814-43d0-9330-16a681fdddaa.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191394928-c0b3afff-9cbf-44cc-960e-bbcde9fd2f92.png)
+![image](https://user-images.githubusercontent.com/36031213/191394948-3ba2c178-6ee9-4534-a44e-d1d2c3e4c531.png)
+
+
+
+
