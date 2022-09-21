@@ -162,4 +162,20 @@ Kamu juga bisa mencari nilai-nilai dengan akhir string tertentu, misalnya "%pudi
 ![image](https://user-images.githubusercontent.com/36031213/191397960-d458871c-5fb5-4841-ae09-3a8ad79a6df9.png)
 ![image](https://user-images.githubusercontent.com/36031213/191397990-0630ba7e-195c-4245-830b-1368dd22b6d0.png)
 
+# Menggunakan Kondisi Negatif
+![image](https://user-images.githubusercontent.com/36031213/191398104-8fd057c2-b10e-4fca-847d-43c57b4402a6.png)
+![image](https://user-images.githubusercontent.com/36031213/191398125-3269d2d4-b694-4cef-ae0b-a06c6282cc11.png)
+
+# Operator NOT
+Untuk menampilkan baris yang tidak memiliki nilai tertentu, gunakan operator **NOT**. Sebenarnya, **NOT** bisa digunakan didepan semua operator yang sudah kita pelajari. Dengan begitu, semua baris yang _tidak memenuhi kondisi yang ditentukan_ akan ditampilkan.
+![image](https://user-images.githubusercontent.com/36031213/191398341-07a795fb-40c9-4fc0-9e18-0ff45d8ea9b7.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191398400-cb7250ee-5d92-42d7-bda4-153b53113be3.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191399412-2ac2ea0d-9363-482c-b0d4-85d6b25f79eb.png)
+![image](https://user-images.githubusercontent.com/36031213/191399438-a8f37f44-8ab9-4457-9fbc-05eac7ed8931.png)
+
+
+
 
