@@ -215,5 +215,8 @@ Seperti operator **AND**, operator **OR** dapat digunakan di kueri SQL untuk mem
 ![image](https://user-images.githubusercontent.com/36031213/191401823-b0c958a2-77c7-46ff-ba74-8c8b27b9c0c1.png)
 ![image](https://user-images.githubusercontent.com/36031213/191401863-5908442d-c1fb-4333-972b-6563d7070020.png)
 
+# Mengurutkan Baris
+![image](https://user-images.githubusercontent.com/36031213/191402168-99f9f7ed-1b2c-4148-8165-bb1519585980.png)
+![image](https://user-images.githubusercontent.com/36031213/191402198-fc1157f5-bda0-49de-8a12-bada37c89e62.png)
 
 
