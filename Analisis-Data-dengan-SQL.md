@@ -159,3 +159,7 @@ Kamu juga bisa mencari nilai-nilai dengan akhir string tertentu, misalnya "%pudi
 # Penerapan
 ![image](https://user-images.githubusercontent.com/36031213/191397410-7b9aa6f1-8bbf-4db2-81d5-bd6113e67002.png)
 
+![image](https://user-images.githubusercontent.com/36031213/191397960-d458871c-5fb5-4841-ae09-3a8ad79a6df9.png)
+![image](https://user-images.githubusercontent.com/36031213/191397990-0630ba7e-195c-4245-830b-1368dd22b6d0.png)
+
+
