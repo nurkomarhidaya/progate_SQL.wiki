@@ -129,7 +129,14 @@ Selain data angka didalam kolom "price", operator perbandingan dapat digunakan p
 ![image](https://user-images.githubusercontent.com/36031213/191395584-22f03a94-7648-48ab-a077-1ac50c5b2b23.png)
 ![image](https://user-images.githubusercontent.com/36031213/191395613-dbc24c45-77f2-4cb8-8659-a38dec9bb68c.png)
 
+# Baris yang Berisi "Puding"
+![image](https://user-images.githubusercontent.com/36031213/191395689-34bbbd09-6b15-44ea-8d75-d722466f2305.png)
+![image](https://user-images.githubusercontent.com/36031213/191395711-601cb15d-30ed-4fc5-b4a8-daab60328238.png)
 
+# Operator LIKE
+Saat ingin menampilkan baris yang berisi karakter tertentu, gunakan operator **LIKE**. Sebagaimana ditampilkan di bawah, kamu bisa menetapkan kondisi untuk menampilkan "baris yang berisi string tertentu" di kolom yang diinginkan.
+![image](https://user-images.githubusercontent.com/36031213/191395871-bd4d7f52-d185-4c92-a498-69b3b036f6f5.png)
 
-
-
+# Wildcard
+Untuk menggunakan operator **LIKE**, Anda harus belajar tentang **wildcard**. Dalam dunia pemrograman, "wildcard" adalah _simbol untuk menggantikan satu / beberapa karakter dalam sebuah string_. Simbol wildcard (%) dapat digunakan dengan operator **LIKE**. Berikut ini adalah contoh menggunakan wildcard untuk menampilkan semua baris yang berisi "puding" di kolom "name".
+![image](https://user-images.githubusercontent.com/36031213/191396055-7b7117b3-2892-427f-a110-27912363f5e9.png)
