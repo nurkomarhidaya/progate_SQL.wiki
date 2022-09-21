@@ -60,3 +60,14 @@ Jika Anda ingin mendapatkan data dari semua kolom dalam tabel, gunakan simbol ( 
 # Mendapatkan Baris Tertentu
 ![image](https://user-images.githubusercontent.com/36031213/191156354-2c4610a8-ed2a-4a39-a8d1-5676214fdaa9.png)
 
+# WHERE
+Untuk mendapatkan baris tertentu, gunakan klausa **WHERE**. Sampai disini, kita sudah mempelajari cara untuk mengakses kolom di tabel tertentu untuk mendapatkan baris-barisnya. Dengan menggunakan **WHERE** kita dapat secara spesifik menunjukkan baris yang memiliki data tertentu.
+
+![image](https://user-images.githubusercontent.com/36031213/191392724-5d8275b0-fc8a-408b-b112-bff86ba952f8.png)
+
+# WHERE (lanjutan)
+Gunakan tanda = seperti contoh di bawah ini untuk menunjukkan baris mana yang ingin Anda ambil dari tabel dalam database
+
+
+
+
