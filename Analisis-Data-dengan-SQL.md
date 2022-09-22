@@ -268,6 +268,20 @@ Selain itu, seperti **ORDER BY, LIMIT **juga bisa digunakan bersamaan dengan kla
 ![image](https://user-images.githubusercontent.com/36031213/191649348-55739182-ed07-48e9-a8ca-c2f587d13f7f.png)
 
 # Tinjauan Ulang Pelajaran
+![image](https://user-images.githubusercontent.com/36031213/191652030-a8aa936f-8068-4745-83dc-b5b9e61f61c5.png)
 
+# 【Tambahan】Menggabungkan ORDER BY dengan LIMIT
+**ORDER BY** dan **LIMIT **ditulis diakhir kueri SQL, tapi mereka dapat digunakan bersamaan dalam satu pernyataan. Pada saat menggunakannya secara bersamaan, **LIMIT** harus ditulis paling akhir. _Berikut ini adalah contoh cara menampilkan hanya 5 harga teratas_.
 
+![image](https://user-images.githubusercontent.com/36031213/191652153-4e9e9f48-35ef-4042-873b-335753fd9b30.png)
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191652293-3a70c61c-3b2a-44af-932a-5efa857899a9.png)
+![image](https://user-images.githubusercontent.com/36031213/191652346-a2dc936f-196f-4151-bf0d-cde37ff7fe5b.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191654272-75c41da7-8b32-4e88-a976-6c6a74bc4f2e.png)
+![image](https://user-images.githubusercontent.com/36031213/191654292-b63fcd97-b7c7-4cea-8492-3791c6869464.png)
+![image](https://user-images.githubusercontent.com/36031213/191654310-1eebc0b5-b904-445a-ad65-b3e34e63b1f0.png)
+![image](https://user-images.githubusercontent.com/36031213/191654335-4a0477c1-0256-49cb-aa6d-439a293dc23f.png)
+![image](https://user-images.githubusercontent.com/36031213/191654348-021ea15b-43bc-472a-a3e0-c1519d698255.png)
+![image](https://user-images.githubusercontent.com/36031213/191654369-ad36dfc1-6671-4e7c-bd9f-c930cf49ba9c.png)
