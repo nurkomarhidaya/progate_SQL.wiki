@@ -1,0 +1,1 @@
+Dalam pelajaran ini kita akan mempelajari cara menggunakan funtion agregat dan pengelompokkan. kita akan menggunakan teknik SQL utuk menganalisa kebiasaan belanja.
