@@ -257,7 +257,17 @@ Jadi, kamu bisa menggunakannya untuk membatasi jumlah hasil.
 ![image](https://user-images.githubusercontent.com/36031213/191407095-d0cb92a7-527e-47ce-9ec4-d6d457dd064b.png)
 
 # LIMIT (3)
-Selain itu, seperti ORDER BY, LIMIT juga bisa digunakan bersamaan dengan klausa WHERE.
+Selain itu, seperti **ORDER BY, LIMIT **juga bisa digunakan bersamaan dengan klausa **WHERE**.
 ![image](https://user-images.githubusercontent.com/36031213/191408097-9d735a4f-3a33-40be-acc3-ee2b28a6288f.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191649229-bfb79898-b3c3-474a-bd8b-1a35b98ee85a.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191649301-541764a8-9f96-4448-8fe8-16d6ae5c24bd.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191649348-55739182-ed07-48e9-a8ca-c2f587d13f7f.png)
+
+# Tinjauan Ulang Pelajaran
+
 
 
