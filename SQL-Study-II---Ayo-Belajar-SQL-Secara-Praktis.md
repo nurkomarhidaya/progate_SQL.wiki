@@ -49,4 +49,10 @@ Agar bisa mendapatkan harga termasuk pajak, kita akan mengkalikan kolom price de
 # Menggunakan Function
 ![image](https://user-images.githubusercontent.com/36031213/191928398-f6b5b5fa-1dca-4b60-9206-34ddbd00ee24.png)
 
+# Mengumpulkan Jumlah Total
+![image](https://user-images.githubusercontent.com/36031213/192067110-3cf3b8b1-4347-4641-b01b-877974565b45.png)
 
+# SUM
+Untuk menghitung jumlah angka di SQL, gunakan function **SUM**.
+Dengan syntax **SUM (column_name)**, dengan pernyataan ini, penghitungan total semua nilai dalam kolom yang ditentukan bisa dilakukan.
+![image](https://user-images.githubusercontent.com/36031213/192067259-9f65f970-09b7-4fb1-b9ad-cb441132bf06.png)
