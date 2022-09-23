@@ -102,3 +102,14 @@ Function **COUNT** digunakan untuk menghitung jumlah total baris pada kolom yang
 # COUNT dan NULL
 Saat menggunakan **COUNT**, jumlah baris yang terhitung tidak mencakup baris dengan nilai NULL. Oleh karena itu, untuk kasus seperti gambar di sebelah kanan, hasil akhir hitungan **COUNT** adalah 4.
 ![image](https://user-images.githubusercontent.com/36031213/192068662-0ee4c140-0daf-4b88-910e-4b772f83bcd2.png)
+
+# Menggunakan COUNT
+Jika Anda ingin menghitung semua baris, termasuk baris dengan nilai NULL, Anda harus menggunakan * (tanda bintang) dengan function COUNT. Ketika digunakan, * akan menghitung jumlah total baris secara keseluruhan, termasuk yang nilainya NULL.
+
+![image](https://user-images.githubusercontent.com/36031213/192068786-5635df4c-62b7-4187-a50b-98ef06f31f1c.png)
+
+# WHERE & COUNT
+Penggunaan function **COUNT** juga dapat dikombinasikan dengan **WHERE**. Pada contoh di bawah, kita menggunakan keduanya untuk melihat total pembelian yang dilakukan oleh Ninja Ken.
+![image](https://user-images.githubusercontent.com/36031213/192068852-1a5ac9c9-ced5-4eb8-921c-70b640301762.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192068926-f01dad37-521d-4e09-9521-e14439ec9e4c.png)
