@@ -42,4 +42,11 @@ Penghitungan dapat dilakukan di SQL dengan operator aritmetika. Sebagaimana dita
 Agar bisa mendapatkan harga termasuk pajak, kita akan mengkalikan kolom price dengan 1.09 (untuk tarif pajak sebesar 9%). Dalam kueri SQL, untuk mendapatkan nilai hasil penghitungan, operator aritmetika dapat digunakan setelah kata kunci SELECT .
 ![image](https://user-images.githubusercontent.com/36031213/191927760-f3692508-c31d-4eeb-bf8d-18c32eae94b4.png)
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191927909-071c25e3-cbf1-4cc7-ac54-74efb0e6c7d1.png)
+![image](https://user-images.githubusercontent.com/36031213/191928312-7405e957-da85-49ee-a91c-032d7a081c56.png)
+
+# Menggunakan Function
+![image](https://user-images.githubusercontent.com/36031213/191928398-f6b5b5fa-1dca-4b60-9206-34ddbd00ee24.png)
+
 
