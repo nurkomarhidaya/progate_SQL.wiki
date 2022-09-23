@@ -29,5 +29,17 @@ Sebagaimana ditampilkan dibawah, Anda dapat menggunakan **DISTINCT** dalam perny
 ![image](https://user-images.githubusercontent.com/36031213/191927088-575021e6-11cc-49a9-b5c8-b601b9602a91.png)
 ![image](https://user-images.githubusercontent.com/36031213/191927130-ebfed01f-22ce-4efd-9fce-85add3e65b8e.png)
 
+# Menggunakan Operator Aritmetika
+![image](https://user-images.githubusercontent.com/36031213/191927272-ec3f3d8c-7a38-4ac5-9a9d-4c1bbc787af2.png)
+![image](https://user-images.githubusercontent.com/36031213/191927300-cf908f72-2d22-416b-a615-3de5e146817f.png)
+
+# Operator Aritmetika
+Penghitungan dapat dilakukan di SQL dengan operator aritmetika. Sebagaimana ditampilkan di bawah, dengan menggunakan operator ini, Anda dapat melakukan penghitungan di baris pada kolom yang Anda tentukan.
+
+![image](https://user-images.githubusercontent.com/36031213/191927516-8946cdc1-03ca-485c-af99-dbb5a9036a79.png)
+
+# Menggunakan Operator Aritmetika
+Agar bisa mendapatkan harga termasuk pajak, kita akan mengkalikan kolom price dengan 1.09 (untuk tarif pajak sebesar 9%). Dalam kueri SQL, untuk mendapatkan nilai hasil penghitungan, operator aritmetika dapat digunakan setelah kata kunci SELECT .
+![image](https://user-images.githubusercontent.com/36031213/191927760-f3692508-c31d-4eeb-bf8d-18c32eae94b4.png)
 
 
