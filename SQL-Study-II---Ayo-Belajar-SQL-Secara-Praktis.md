@@ -6,3 +6,22 @@ kita akan menggunakan teknik SQL utuk menganalisa kebiasaan belanja.
 # Mengolah Hasil
 ![image](https://user-images.githubusercontent.com/36031213/191657639-5a0237d7-1353-4300-aaed-2afff66dd536.png)
 ![image](https://user-images.githubusercontent.com/36031213/191657663-0987f930-4d6f-4f7f-8c34-893e9368794f.png)
+
+# Mengecualikan Data Duplikat
+![image](https://user-images.githubusercontent.com/36031213/191878652-eb2a80fe-4214-4568-ac00-8ed6b978ee31.png)
+![image](https://user-images.githubusercontent.com/36031213/191878665-3fd7ea0a-1626-4a44-8ddb-288f00c9bcd7.png)
+
+# DISTINCT
+
+Dengan menggunakan **DISTINCT**, Anda dapat mengecualikan baris yang memiliki data yang sama dari hasil pencarian. Anda dapat menentukan nama kolom untuk mendapatkan baris unik dan mengecualikan duplikatnya. Untuk melakukan hal ini, gunakan syntax berikut: **DISTINCT( column_name )**
+
+![image](https://user-images.githubusercontent.com/36031213/191878727-d13f509a-d287-4d61-aafe-304616219385.png)
+
+# Menggunakan DISTINCT
+Sebagaimana ditampilkan dibawah, Anda dapat menggunakan **DISTINCT** dalam pernyataan **SELECT** untuk mengecualikan baris duplikat. Dalam contoh dibawah, pernyataan memilih kolom name dari tabel purchases dengan mengecualikan duplikat.
+
+![image](https://user-images.githubusercontent.com/36031213/191878840-a4fc49d2-00a5-4ef8-8b12-8cbdd20648d1.png)
+
+# Penerapan
+
+
