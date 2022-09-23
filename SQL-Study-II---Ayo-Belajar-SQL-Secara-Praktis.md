@@ -23,5 +23,11 @@ Sebagaimana ditampilkan dibawah, Anda dapat menggunakan **DISTINCT** dalam perny
 ![image](https://user-images.githubusercontent.com/36031213/191878840-a4fc49d2-00a5-4ef8-8b12-8cbdd20648d1.png)
 
 # Penerapan
+![image](https://user-images.githubusercontent.com/36031213/191926499-62f06dce-6f95-4148-849a-c6e50e8d2ffe.png)
+
+![image](https://user-images.githubusercontent.com/36031213/191927053-79ad31e5-8491-4a04-9a57-54c94fc69b1d.png)
+![image](https://user-images.githubusercontent.com/36031213/191927088-575021e6-11cc-49a9-b5c8-b601b9602a91.png)
+![image](https://user-images.githubusercontent.com/36031213/191927130-ebfed01f-22ce-4efd-9fce-85add3e65b8e.png)
+
 
 
