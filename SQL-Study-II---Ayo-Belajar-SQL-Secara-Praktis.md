@@ -113,3 +113,14 @@ Penggunaan function **COUNT** juga dapat dikombinasikan dengan **WHERE**. Pada c
 ![image](https://user-images.githubusercontent.com/36031213/192068852-1a5ac9c9-ced5-4eb8-921c-70b640301762.png)
 
 ![image](https://user-images.githubusercontent.com/36031213/192068926-f01dad37-521d-4e09-9521-e14439ec9e4c.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192069121-2204bd08-5f0b-4ee9-981b-1bdb5798515a.png)
+![image](https://user-images.githubusercontent.com/36031213/192069137-aec376fd-b3ca-490d-a668-8ae7e8ecc68b.png)
+![image](https://user-images.githubusercontent.com/36031213/192069150-4411893a-0f23-4bfb-b8ea-036dfe411237.png)
+
+# Menemukan Nilai Maksimum dan Minimum
+![image](https://user-images.githubusercontent.com/36031213/192069202-bde17229-e828-414a-8663-a5ae0b54796b.png)
+
+# MAX & MIN
+Dengan function **MAX** di SQL, Anda bisa mendapatkan **nilai maksimum** dari baris milik kolom tertentu. Sebaliknya, dengan menggunakan function **MIN**, Anda bisa mendapatkan nilai minimum-nya.
+
