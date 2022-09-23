@@ -56,3 +56,32 @@ Agar bisa mendapatkan harga termasuk pajak, kita akan mengkalikan kolom price de
 Untuk menghitung jumlah angka di SQL, gunakan function **SUM**.
 Dengan syntax **SUM (column_name)**, dengan pernyataan ini, penghitungan total semua nilai dalam kolom yang ditentukan bisa dilakukan.
 ![image](https://user-images.githubusercontent.com/36031213/192067259-9f65f970-09b7-4fb1-b9ad-cb441132bf06.png)
+
+# Menggunakan SUM
+Function SUM digunakan setelah SELECT untuk mendapatkan hasil agregat. Digambar kanan bawah ini adalah contoh hasilnya.
+![image](https://user-images.githubusercontent.com/36031213/192067397-38e22fc1-e9a5-465e-a159-3eeafd359301.png)
+
+# Menggabungkan WHERE & SUM
+Penggunaan function **SUM **juga dapat dikombinasikan dengan **WHERE**. Pada contoh di bawah, keduanya dapat dikombinasikan untuk mendapatkan jumlah total uang yang digunakan oleh Ninja Ken.
+![image](https://user-images.githubusercontent.com/36031213/192067477-4ddf3ee1-9681-4b4d-9e09-acfeffcfc1fd.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192067681-c19a032d-8003-46d0-b61d-6cf75655e1b2.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192067717-7dfef187-38eb-4a88-b2a0-9fe9283af596.png)
+![image](https://user-images.githubusercontent.com/36031213/192067742-958306ad-cb6a-4b06-8478-7fd17c9c53b4.png)
+
+# Menghitung Rata-Rata
+![image](https://user-images.githubusercontent.com/36031213/192067802-0d97b9fb-af00-4c5b-a034-7ade2d642700.png)
+
+# AVG
+Untuk menghitung rata-rata angka di SQL, Anda dapat menggunakan **AVG**. Menggunakan syntax **AVG (column_name)**, Anda dapat menghitung nilai rata-rata pada kolom yang dinginkan.
+![image](https://user-images.githubusercontent.com/36031213/192067912-1b3df032-c436-4f6a-ab5a-bc50403d22af.png)
+
+# Menggunakan AVG
+Function **AVG** dapat digunakan setelah **SELECT** untuk menghitung rata-rata baris untuk kolom tertentu. Di kanan bawah ini adalah contoh keluaran hasilnya.
+![image](https://user-images.githubusercontent.com/36031213/192067989-9aaaafc1-945c-49c7-acf1-3495a892b3c9.png)
+
+# Menggabungkan WHERE & AVG
+Penggunaan function **AVG** juga dapat dikombinasikan dengan klausa **WHERE**. Pada contoh dibawah, kita menggunakan **WHERE** untuk mendapatkan harga rata-rata pembelian yang khususnya dilakukan oleh Ninja Ken.
+![image](https://user-images.githubusercontent.com/36031213/192068102-809bc26a-66dc-497c-b4de-db5a9a071bde.png)
