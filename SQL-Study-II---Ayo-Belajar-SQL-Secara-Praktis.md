@@ -85,3 +85,20 @@ Function **AVG** dapat digunakan setelah **SELECT** untuk menghitung rata-rata b
 # Menggabungkan WHERE & AVG
 Penggunaan function **AVG** juga dapat dikombinasikan dengan klausa **WHERE**. Pada contoh dibawah, kita menggunakan **WHERE** untuk mendapatkan harga rata-rata pembelian yang khususnya dilakukan oleh Ninja Ken.
 ![image](https://user-images.githubusercontent.com/36031213/192068102-809bc26a-66dc-497c-b4de-db5a9a071bde.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192068244-dacd2fa3-1760-4d15-b805-e0cb6826e025.png)
+![image](https://user-images.githubusercontent.com/36031213/192068341-2a7a93f3-4e1e-4441-b621-d52bdd337fd1.png)
+![image](https://user-images.githubusercontent.com/36031213/192068391-40fd8948-9b94-493d-81bb-78ededa0e3ae.png)
+![image](https://user-images.githubusercontent.com/36031213/192068417-78232a64-df12-407b-b5df-9f99f5e6d561.png)
+
+# Menghitung Jumlah Baris
+![image](https://user-images.githubusercontent.com/36031213/192068471-4b39b68a-1d89-4d4e-b685-c5f8233ac6ab.png)
+
+# COUNT
+Function **COUNT** digunakan untuk menghitung jumlah total baris pada kolom yang ditargetkan. Ini dapat dilakukan dengan menggunakan syntax **COUNT(column_name)** sebagaimana ditampilkan pada contoh di bawah.
+![image](https://user-images.githubusercontent.com/36031213/192068580-c837e3a2-ba4a-4eca-a29b-34fbc81ef3e6.png)
+
+# COUNT dan NULL
+Saat menggunakan **COUNT**, jumlah baris yang terhitung tidak mencakup baris dengan nilai NULL. Oleh karena itu, untuk kasus seperti gambar di sebelah kanan, hasil akhir hitungan **COUNT** adalah 4.
+![image](https://user-images.githubusercontent.com/36031213/192068662-0ee4c140-0daf-4b88-910e-4b772f83bcd2.png)
