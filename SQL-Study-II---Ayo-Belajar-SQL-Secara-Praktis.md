@@ -158,3 +158,11 @@ Untuk menggunakan pengelompokan dengan data agregat, Anda dapat menambahkan **GR
 Saat menggunakan **GROUP BY**, kolom yang ditentukan untuk mengelompokkan item atau function agregat sering digunakan didalam **SELECT**. Seperti contoh di bawah ini, karena function agregat **SUM()** tidak diberikan nama kolom, tidak ada yang dapat dikelompokkan oleh **GROUP BY** dan pada akhirnya yang ditampilkan adalah instance untuk setiap nilai "purchased_at".
 
 ![image](https://user-images.githubusercontent.com/36031213/192077368-40b3eb21-488e-4c6c-a553-49070f35ac69.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192077417-5ceaac8e-beeb-48be-9f46-787758323d26.png)
+![image](https://user-images.githubusercontent.com/36031213/192077485-a92c0d4e-1463-4df2-bf6c-e272eb11abc0.png)
+![image](https://user-images.githubusercontent.com/36031213/192077497-d6f55736-2c52-4cd6-b2b0-cd3a3f554997.png)
+
+
+
