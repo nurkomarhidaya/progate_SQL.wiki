@@ -123,4 +123,12 @@ Penggunaan function **COUNT** juga dapat dikombinasikan dengan **WHERE**. Pada c
 
 # MAX & MIN
 Dengan function **MAX** di SQL, Anda bisa mendapatkan **nilai maksimum** dari baris milik kolom tertentu. Sebaliknya, dengan menggunakan function **MIN**, Anda bisa mendapatkan nilai minimum-nya.
+![image](https://user-images.githubusercontent.com/36031213/192070528-2a32441b-29e9-4421-9e5a-46b7a7381d30.png)
 
+# Menggunakan MAX dan MIN
+Sama dengan function agregat lainnya, **MAX** dan **MIN** dapat digunakan setelah **SELECT**. Seperti contoh dibawah, dengan menetapkan kolom price di function MAX, Anda bisa mendapatkan _item dengan harga tertingg_i untuk semua baris dikolom price.
+
+![image](https://user-images.githubusercontent.com/36031213/192070618-b3f4affd-ea4c-4a72-8e87-83c6ebc6bb1c.png)
+
+# Menggabungkan WHERE dengan MAX・MIN
+Penggunaan MAX dan MIN dapat dikombinasikan dengan WHERE, sama caranya dengan function agregat lainnya. Pada contoh dibawah ini, kita menggunakan MAX dan WHERE untuk mendapatkan pembelian paling mahal yang dilakukan oleh Ninja Ken.
