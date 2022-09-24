@@ -241,3 +241,12 @@ Karena **HAVING** mencari dari tabel setelah pengelompokan, kolom yang digunakan
 - Saya sudah menyiapkan serangkaian tantangan agar Anda bisa mempraktikkan semua  yang sudah dipelajari dalam pelajaran ini. Anda tidak perlu terburu-buru. Jika tidak yakin, sebaiknya baca halaman sebelumnya.
 - Terima kasih banyak! Saya akan berusaha sebaik mungkin!
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192081809-d32530f4-9eab-4b65-bc2e-161e091f8c4a.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192082049-afa17bbe-07db-4716-9e8d-4a025a6ef7ff.png)
+![image](https://user-images.githubusercontent.com/36031213/192082058-9320cabb-f180-420b-bda0-d9c955c1d74c.png)
+
+
+
+
