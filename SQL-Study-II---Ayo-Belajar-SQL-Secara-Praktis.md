@@ -172,3 +172,14 @@ Anda dapat menggunakan **GROUP BY** untuk banyak kolom dengan memasukkan nama ko
 
 ![image](https://user-images.githubusercontent.com/36031213/192078223-1c2d93a4-60a9-40b4-a1aa-acd4af147734.png)
 
+# GROUP BY dengan Banyak Kolom
+Menggunakan **GROUP BY** dengan beberapa kolom dapat mengkombinasikan data untuk menghasilkan grup seperti di bawah ini.
+![image](https://user-images.githubusercontent.com/36031213/192078288-1b7314e0-757a-4bb6-ae8c-ac0b3dada273.png)
+
+# Hasil Penggunaan GROUP BY dengan banyak Kolom
+Menggunakan function agregat pada grup tertentu akan lebih efektif daripada menggunakannya pada semua hasil. Dibawah ini adalah contoh penggunaan function **SUM** dan **COUNT** pada hasil yang telah dikelompokkan.
+![image](https://user-images.githubusercontent.com/36031213/192078326-672e1d77-5388-4bf3-9a32-97a3dc5dc167.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192078358-d10a5e3a-72b9-4f5a-bb04-a06b072080d2.png)
+![image](https://user-images.githubusercontent.com/36031213/192078466-904ccda8-6f5d-43cc-a65c-f2c2cf5ee95b.png)
+![image](https://user-images.githubusercontent.com/36031213/192078474-378994a1-8ed6-4c7b-8614-50c2ba01b4dc.png)
