@@ -164,5 +164,8 @@ Saat menggunakan **GROUP BY**, kolom yang ditentukan untuk mengelompokkan item a
 ![image](https://user-images.githubusercontent.com/36031213/192077485-a92c0d4e-1463-4df2-bf6c-e272eb11abc0.png)
 ![image](https://user-images.githubusercontent.com/36031213/192077497-d6f55736-2c52-4cd6-b2b0-cd3a3f554997.png)
 
+# Mengelompokkan Hasil dari Banyak Kolom
+![image](https://user-images.githubusercontent.com/36031213/192077955-2a72b753-b37a-497d-9ca7-acbffe4c1162.png)
+
 
 
