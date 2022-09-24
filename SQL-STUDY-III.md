@@ -28,3 +28,8 @@ Ayo kita pelajari analisis data tingkat advance!
 Dalam SQL, Anda dapat menulis statement dalam statement, statement ini dinamakan subkueri. Hal ini memungkinkan Anda menggabungkan beberapa statement SQL menjadi 1 sehingga Anda bisa mendapatkan data yang lebih kompleks. Contoh di bawah ini menunjukkan cara mendapatkan "nama pemain dengan skor yang lebih tinggi dari Will".
 
 ![image](https://user-images.githubusercontent.com/36031213/192082618-69e74eb2-918b-4b2a-9694-ae78c982eb42.png)
+
+# Menulis Subkueri
+Anda dapat membuat subkueri dengan meletakkannya dalam tanda kurung, seperti di bawah ini. Menulis subkueri umumnya sama seperti menulis statement SQL, kecuali subkueri tidak memerlukan titik koma. Hanya satu titik koma yang diperlukan di akhir statement SQL.
+![image](https://user-images.githubusercontent.com/36031213/192082671-88e84699-e27e-49bc-8a7f-dba9c248d546.png)
+
