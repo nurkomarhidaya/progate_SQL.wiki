@@ -234,3 +234,10 @@ Karena **HAVING** mencari dari tabel setelah pengelompokan, kolom yang digunakan
 
 # Penerapan
 ![image](https://user-images.githubusercontent.com/36031213/192081390-b982aeb3-c5c7-4a84-b1c0-3076bcb182ec.png)
+
+# Mempraktikkan Semua Yang Sudah Anda Pelajari
+- Sejauh ini, Anda sudah belajar dengan baik. Sekarang, Anda sudah dapat menganalisis pengeluaran dengan baik.
+- Ya! Dan saya pasti bisa lebih berhemat mulai sekarang!
+- Saya sudah menyiapkan serangkaian tantangan agar Anda bisa mempraktikkan semua  yang sudah dipelajari dalam pelajaran ini. Anda tidak perlu terburu-buru. Jika tidak yakin, sebaiknya baca halaman sebelumnya.
+- Terima kasih banyak! Saya akan berusaha sebaik mungkin!
+
