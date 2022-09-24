@@ -183,3 +183,45 @@ Menggunakan function agregat pada grup tertentu akan lebih efektif daripada meng
 ![image](https://user-images.githubusercontent.com/36031213/192078358-d10a5e3a-72b9-4f5a-bb04-a06b072080d2.png)
 ![image](https://user-images.githubusercontent.com/36031213/192078466-904ccda8-6f5d-43cc-a65c-f2c2cf5ee95b.png)
 ![image](https://user-images.githubusercontent.com/36031213/192078474-378994a1-8ed6-4c7b-8614-50c2ba01b4dc.png)
+
+# Mengelompokkan Menurut Kondisi Tepat
+![image](https://user-images.githubusercontent.com/36031213/192078506-75106639-0965-4db8-8ba1-d49b634eddae.png)
+
+# WHERE & GROUP BY
+**GROUP BY** juga dapat digunakan dengan klausa **WHERE**. Untuk melakukan hal ini, letakkan **GROUP BY** setelah **WHERE** dalam statement SQL. Sebagaimana ditampilkan dibawah, function ini memiliki urutannya sendiri: **WHERE** diletakkan pertama, lalu **GROUP BY**, diikuti dengan function agregat.
+![image](https://user-images.githubusercontent.com/36031213/192078574-28a02ddd-d0d6-4a79-a058-9f28600dffde.png)
+
+# Urutan Penggunaan WHERE dan GROUP BY (1)
+Untuk mendapatkan jumlah total uang makanan yang dibelanjakan setiap karakter pada hari tertentu, ikuti 3 langkah berikut:
+① Cari baris dengan nilai category "makanan"
+② Kelompokkan nilai menurut kolom character_name dan purchased_at. Untuk langkah ketiga akan dijelaskan pada slide berikutnya.
+
+![image](https://user-images.githubusercontent.com/36031213/192078605-c1e057ec-a9d0-4378-a21e-6f68e127aad3.png)
+
+# Urutan Penggunaan WHERE dan GROUP BY (2)
+Terakhir, ③ Terapkan function agregat untuk mengelompokkan hasil
+![image](https://user-images.githubusercontent.com/36031213/192078627-f5b9fb28-8b4c-4a47-9112-447f013c80ca.png)
+
+# Menulis SQL dengan WHERE dan GROUP BY
+![image](https://user-images.githubusercontent.com/36031213/192078646-7de1ee5a-0683-4b03-be86-d7f3f3c72103.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192078667-e2f34086-c4b6-40dc-ad06-a669765f2a7b.png)
+![image](https://user-images.githubusercontent.com/36031213/192078788-d9d44500-b968-4580-9b7f-2ea6c64254c0.png)
+![image](https://user-images.githubusercontent.com/36031213/192078794-1c20523f-7bfa-4bc5-84a6-701abba67cb0.png)
+
+# Mempersempit Data yang Dikelompokkan
+![image](https://user-images.githubusercontent.com/36031213/192078837-bb71d186-ed7a-4c54-9aa4-e68e0dbf2eb9.png)
+![image](https://user-images.githubusercontent.com/36031213/192078841-5db8daf9-4420-4bee-b73a-dc4ccacfe2e9.png)
+
+# HAVING
+Jika Anda ingin mempersempit penyaringan hasil data yang dikelompokkan menggunakan **GROUP BY**, Anda dapat menggunakan **HAVING**. Sebagaimana ditampilkan pada contoh dibawah, kita bisa mendapatkan grup dengan kondisi tertentu dengan menggunakan syntax: GROUP BY column_name HAVING kondisi.
+![image](https://user-images.githubusercontent.com/36031213/192078888-975becca-8aed-4516-a101-48a61b56be4e.png)
+
+# WHERE & HAVING
+Untuk mempersempit data setelah pengelompokan, gunakanlah **HAVING**, bukan **WHERE**, karena SQL memiliki urutan specific dalam menjalankan kueri-nya. Sebagaimana ditampilkan pada gambar di bawah, **WHERE** dijalankan pertama, lalu **GROUP BY**, lalu function, dan **HAVING** dijalankan terakhir.
+
+![image](https://user-images.githubusercontent.com/36031213/192078933-10993d7f-41c6-459d-91bf-258da8954dd1.png)
+
+# Perbedaan Antara WHERE dan HAVING
+Bergantung pada urutannya, **WHERE** dan **HAVING** mencari target yang berbeda. **WHERE** mencari seluruh tabel sebelum pengelompokan, sementara HAVING mencari grup yang dibuat dengan GROUP BY.
