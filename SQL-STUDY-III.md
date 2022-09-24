@@ -33,3 +33,4 @@ Dalam SQL, Anda dapat menulis statement dalam statement, statement ini dinamakan
 Anda dapat membuat subkueri dengan meletakkannya dalam tanda kurung, seperti di bawah ini. Menulis subkueri umumnya sama seperti menulis statement SQL, kecuali subkueri tidak memerlukan titik koma. Hanya satu titik koma yang diperlukan di akhir statement SQL.
 ![image](https://user-images.githubusercontent.com/36031213/192082671-88e84699-e27e-49bc-8a7f-dba9c248d546.png)
 
+# Alur Menjalankan Code
