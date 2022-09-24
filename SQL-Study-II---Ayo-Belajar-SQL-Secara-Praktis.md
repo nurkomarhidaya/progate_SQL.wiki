@@ -166,3 +166,9 @@ Saat menggunakan **GROUP BY**, kolom yang ditentukan untuk mengelompokkan item a
 
 # Mengelompokkan Hasil dari Banyak Kolom
 ![image](https://user-images.githubusercontent.com/36031213/192077955-2a72b753-b37a-497d-9ca7-acbffe4c1162.png)
+
+# Cara Menggunakan GROUP BY dengan banyak Kolom
+Anda dapat menggunakan **GROUP BY** untuk banyak kolom dengan memasukkan nama kolom-kolom tersebut dan memisahkannya dengan koma (,). Kita akan lihat apa saja jenis pengelompokan dan agregat yang dapat dibuat dislide berikutnya.
+
+![image](https://user-images.githubusercontent.com/36031213/192078223-1c2d93a4-60a9-40b4-a1aa-acd4af147734.png)
+
