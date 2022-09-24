@@ -131,4 +131,30 @@ Sama dengan function agregat lainnya, **MAX** dan **MIN** dapat digunakan setela
 ![image](https://user-images.githubusercontent.com/36031213/192070618-b3f4affd-ea4c-4a72-8e87-83c6ebc6bb1c.png)
 
 # Menggabungkan WHERE dengan MAX・MIN
-Penggunaan MAX dan MIN dapat dikombinasikan dengan WHERE, sama caranya dengan function agregat lainnya. Pada contoh dibawah ini, kita menggunakan MAX dan WHERE untuk mendapatkan pembelian paling mahal yang dilakukan oleh Ninja Ken.
+Penggunaan **MAX** dan **MIN** dapat dikombinasikan dengan **WHERE**, sama caranya dengan function agregat lainnya. Pada contoh dibawah ini, kita menggunakan **MAX** dan **WHERE** untuk mendapatkan pembelian paling mahal yang dilakukan oleh Ninja Ken.
+![image](https://user-images.githubusercontent.com/36031213/192077148-1f4178d9-197a-416a-8d57-70b56e44e204.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192077166-dba2305f-f438-4777-b967-d8be33e7a15e.png)
+![image](https://user-images.githubusercontent.com/36031213/192077212-0c576e10-aafd-4a17-92e6-fcb92faf586d.png)
+![image](https://user-images.githubusercontent.com/36031213/192077218-1f6b93f6-d102-4ccc-9b6c-9ad5af8619ba.png)
+![image](https://user-images.githubusercontent.com/36031213/192077224-13190cff-f5ad-417e-8131-3f338632261d.png)
+
+# Mengelompokkan Baris
+![image](https://user-images.githubusercontent.com/36031213/192077236-0540c9b4-2024-4075-b14b-7eda148dacc6.png)
+![image](https://user-images.githubusercontent.com/36031213/192077243-42418cae-66c5-42df-b338-0605d183c41a.png)
+
+# GROUP BY
+Dengan **GROUP BY**, Anda dapat mengelompokkan baris. Misalnya, menggunakan syntax **GROUP BY column_name**, sebagaimana ditampilkan di bawah ini, baris dengan nilai yang sama akan dikelompokkan untuk kolom yang Anda tentukan.
+
+![image](https://user-images.githubusercontent.com/36031213/192077275-884e99fe-f866-4c9c-9d3a-1f18245b10b6.png)
+
+# Mengelompokkan & Mengagregat
+Untuk menggunakan pengelompokan dengan data agregat, Anda dapat menambahkan **GROUP BY column_name** pada akhir statement SQL seperti gambar disisi kiri. Dalam kasus seperti gambar dibawah, code ini akan menerapkan function agregat untuk menampilkan jumlah harga bagi setiap data tanggal unik dikolom "purchased_at".
+
+![image](https://user-images.githubusercontent.com/36031213/192077333-28afadab-5cf0-4556-9b3f-e8db3f6ab012.png)
+
+# Catatan Tentang GROUP BY
+Saat menggunakan **GROUP BY**, kolom yang ditentukan untuk mengelompokkan item atau function agregat sering digunakan didalam **SELECT**. Seperti contoh di bawah ini, karena function agregat **SUM()** tidak diberikan nama kolom, tidak ada yang dapat dikelompokkan oleh **GROUP BY** dan pada akhirnya yang ditampilkan adalah instance untuk setiap nilai "purchased_at".
+
+![image](https://user-images.githubusercontent.com/36031213/192077368-40b3eb21-488e-4c6c-a553-49070f35ac69.png)
