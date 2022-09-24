@@ -232,3 +232,5 @@ Bergantung pada urutannya, **WHERE** dan **HAVING** mencari target yang berbeda.
 Karena **HAVING** mencari dari tabel setelah pengelompokan, kolom yang digunakan dalam pernyataan kondisional selalu menggunakan kolom dari tabel yang dikelompokkan.
 ![image](https://user-images.githubusercontent.com/36031213/192080236-9bc98ffd-faa8-41ed-9e1d-d843c6da1128.png)
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192081390-b982aeb3-c5c7-4a84-b1c0-3076bcb182ec.png)
