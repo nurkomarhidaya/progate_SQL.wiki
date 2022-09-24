@@ -225,3 +225,10 @@ Untuk mempersempit data setelah pengelompokan, gunakanlah **HAVING**, bukan **WH
 
 # Perbedaan Antara WHERE dan HAVING
 Bergantung pada urutannya, **WHERE** dan **HAVING** mencari target yang berbeda. **WHERE** mencari seluruh tabel sebelum pengelompokan, sementara HAVING mencari grup yang dibuat dengan GROUP BY.
+
+![image](https://user-images.githubusercontent.com/36031213/192080218-4d9c212c-3532-460f-a1af-d73d3a6b4300.png)
+
+# Catatan Tentang HAVING
+Karena **HAVING** mencari dari tabel setelah pengelompokan, kolom yang digunakan dalam pernyataan kondisional selalu menggunakan kolom dari tabel yang dikelompokkan.
+![image](https://user-images.githubusercontent.com/36031213/192080236-9bc98ffd-faa8-41ed-9e1d-d843c6da1128.png)
+
