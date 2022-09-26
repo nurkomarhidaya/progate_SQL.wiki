@@ -41,3 +41,72 @@ Jika statement SQL mencakup subkueri, code subkueri-nya akan dijalankan terlebih
 
 ![image](https://user-images.githubusercontent.com/36031213/192195063-1cc6a12a-feab-4b01-8ec5-e69c773929f4.png)
 ![image](https://user-images.githubusercontent.com/36031213/192195076-3c44d23b-59e3-4549-9e95-1fa2926b27bd.png)
+
+# Membuat Data Lebih Mudah Dibaca
+Guru Domba, berkat Anda, saya sudah memahami subkueri! Akan tetapi, adakah cara untuk menyimpan hasil pengelolahan data agar mudah dicari pas saya membutuhkanya? 
+
+Ada! Kita dapat menggunakan AS untuk menyimpan dan mengubah nama hasil pengolahan data kita. Saya akan menunjukkan caranya.
+
+# Menggunakan AS
+Dengan menggunakan **AS**, Anda dapat membuat label sementara untuk tabel dan nama kolom. Untuk melakukannya, gunakan syntax: _column_name AS "Nama Baru"_.
+Ini akan menampilkan _column_name sebagai Nama Baru_.
+![image](https://user-images.githubusercontent.com/36031213/192195640-ff684865-8f88-41e2-b142-fffdef3cd2f6.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192195769-908068b4-ab19-4194-b27d-8b3399c196d8.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192196948-60ebcd15-36c9-44cf-aa58-3826b44fa2aa.png)
+![image](https://user-images.githubusercontent.com/36031213/192196971-e4434998-516c-4fcb-8359-85f011c50841.png)
+
+# Tabel countries
+![image](https://user-images.githubusercontent.com/36031213/192197022-fd982c02-edfb-42db-888a-51a5a8c01048.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192197059-8340467a-f1bb-46f2-917e-ec3bc84e71d0.png)
+![image](https://user-images.githubusercontent.com/36031213/192197383-85d29cb2-8cf1-4c0f-b0cd-5348cbb6cacd.png)
+
+# Menggabungkan Tabel (1)
+Saya sudah memikirkannya, apakah kita bisa menggunakan data pemain dan data spesifik negara sekaligus? Saya ingin tahu apakah pemain dari sebuah negara memiliki kesamaan!
+
+Pemikiran yang bagus, Ken! Tentu, kita bisa menggunakan beberapa tabel sekaligus. Kita harus melakukan persiapan agar dapat menggunakan tabel players dan tabel countries. 
+
+# Menggabungkan Tabel (2)
+Untuk menggunakan tabel secara bersamaan, kita harus menambahkan dua kolom, yaitu foreign key (kunci asing) dan primary key (kunci utama)! Karena sudah ada kunci utama (id) di tabel countries, kita cukup menambahkan kunci asing (country_id) ke tabel players.
+
+Terima kasih, Guru! jadi kedua baris akan terhubung jika foreign key dan primary key sama?
+
+Tepat sekali. Saya akan mengajari Anda lebih banyak tentang foreign key dan primary key di slide berikutnya.
+![image](https://user-images.githubusercontent.com/36031213/192197546-a4bd7f25-e110-4c34-86a8-ee504719782d.png)
+
+# Cara Penggabungan Tabel
+Di SQL, foreign key dan primary key digunakan untuk menyambungkan tabel. Dengan menentukan primary key di tabel lain dengan foreign key, Anda dapat menyambungkan tabel.
+![image](https://user-images.githubusercontent.com/36031213/192197633-333a4aa5-29e1-429f-8ec9-6a4dd1e139b7.png)
+
+# Manfaat Menggabungkan Tabel
+Menggabungkan dua tabel memiliki keuntungan lebih dibandingkan menggabungkan kolom. Salah satunya adalah memudahkan pengelolaan data, seperti yang ditampilkan di bawah ini.
+![image](https://user-images.githubusercontent.com/36031213/192197708-19ba2a68-92be-4e7a-938f-729009a2cb3f.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192197946-841c465e-a656-4bba-994a-b9a9390b296f.png)
+![image](https://user-images.githubusercontent.com/36031213/192198066-77cff411-d3c1-46d5-9a2f-a67a978e0950.png)
+
+# Menggabungkan Tabel
+Mantap! Kita dapat menggunakan ke dua data pemain dan data negara sekaligus! Tetapi saya merasa sedikit sulit untuk memahaminya. Adakah cara yang lebih mudah?
+
+Tentu saja, kita bisa menggabungkan tabel menggunakan JOIN. Jika Anda menggunakan JOIN, Anda bisa mendapatkan data dari hasil tabel yang digabungkan dengan cara yang sama layaknya dari satu tabel.
+
+Serius? Ajari saya lebih lanjut donk tentang JOIN!
+
+# Apa itu JOIN?
+**JOIN** digunakan untuk menggabungkan beberapa tabel menjadi satu. Kondisi untuk penggabungan ditentukan dengan **ON**. Setelahnya, Anda bisa mendapatkan data dari tabel hasil gabungan selayaknya dari satu tabel. Di bawah ini adalah contoh cara menggabungkan dua tabel, **tabel_a** dan **tabel_b**.
+![image](https://user-images.githubusercontent.com/36031213/192199529-edf5f6a7-60ed-4b68-8de5-78d7821f7928.png)
+
+# Kondisi Penggabungan
+Untuk menulis kondisi penggabungan, gunakan syntax: _ON table_a.column_name = table_b.column_name_.
+Dalam contoh di bawah bagian kanan, _country_id_ tabel _players_ dan _id_ tabel _countries_ digunakan untuk penggabungan.
+
+![image](https://user-images.githubusercontent.com/36031213/192199707-4d181061-052d-43f3-9c53-974c700d02f2.png)
+
+# Perintah Eksekusi untuk JOIN
+Seperti yang ditampilkan contoh dibawah ini, jika statement SQL berisi klausa JOIN, JOIN akan dijalankan terlebih dahulu. Berikutnya, SELECT akan dijalankan di tabel gabungan.
+![image](https://user-images.githubusercontent.com/36031213/192200334-2938efb6-5814-4f5c-91b1-e6993c106d25.png)
