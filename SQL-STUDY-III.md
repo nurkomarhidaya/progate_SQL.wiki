@@ -192,3 +192,30 @@ ON players.country_id = countries.id
 LEFT JOIN teams
 ON players.previous_team_id = teams.id
 ;`
+
+# Mempraktikkan Hal Yang Sudah Anda Pelajari
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192211386-6ba7e590-fe40-41e1-88b2-3df88c1e92eb.png)
+ `SELECT name AS "nama pemain", height AS "tinggi pemain"
+FROM players
+WHERE height > (
+  SELECT AVG(height)
+  FROM players
+)
+;`
+
+`SELECT *
+FROM players
+JOIN countries
+ON players.country_id = countries.id
+WHERE countries.name = "Jepang"
+AND height >= 180
+;`
+
+`SELECT countries.name AS "nama negara", AVG(goals) AS "skor rata-rata" 
+FROM players
+JOIN countries
+ON players.country_id = countries.id
+GROUP BY countries.name
+;`
+
