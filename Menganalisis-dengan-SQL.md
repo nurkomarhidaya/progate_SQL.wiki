@@ -139,7 +139,44 @@ WHERE price <= 70 AND price - cost > (
 );
 `
 # Menganalisis Data Penjualan
+Sekarang tolong analisis data penjualan produk yang disimpan di dalam tabel sales_record.
 
+Jadi, tabel ini bisa menunjukkan berapa kali suatu produk terjual?
 
+Tepat sekali!
 
+# Tabel sales_records
+Dalam tabel sales_records ada 3 kolom: id produk yang dibeli (item_id), id orang yang membeli (user_id), dan tanggal pembelian (purchased_at).
+![image](https://user-images.githubusercontent.com/36031213/192238971-7fa47ef5-089f-4a6f-a589-dabe4e3d3fb1.png)
 
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192239175-7320c0d2-82e8-46b9-a8e6-263394dce9a9.png)
+![image](https://user-images.githubusercontent.com/36031213/192240852-79582e63-d33f-4697-84f2-21feab55f7e1.png)
+![image](https://user-images.githubusercontent.com/36031213/192240903-219effb7-597b-4729-a968-58d583478cec.png)
+
+#Analisis dengan Tabel Gabungan (1)
+Penerapan
+
+![image](https://user-images.githubusercontent.com/36031213/192241140-12ba7a2f-37a7-45c2-b75e-694453907fe5.png)
+![image](https://user-images.githubusercontent.com/36031213/192242672-0b5489c9-d313-4b6d-b4db-1e1ad8a16e11.png)
+![image](https://user-images.githubusercontent.com/36031213/192242740-d2b732f0-832e-41d8-917e-e02b2d4d833b.png)
+
+# Analisis Harian
+Saya berhasil menggabungkan tabel untuk mendapatkan total laba dan data lainnya!
+
+Wah, terima kasih ya!
+Nah sekarang saya mau melihat dinamika penjualan sehari-harinya. Caranya adalah menggunakan pengelompokan.
+
+Pengelompokan? berarti saya bisa menggunakan GROUP BY untuk mengumpulkan data tersebut! Baiklah akan kucoba!
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192242949-5ba01f0d-f93a-447a-ad9a-67069fe3b924.png)
+![image](https://user-images.githubusercontent.com/36031213/192243371-117452ff-549d-4f4d-b337-4ed061493dcd.png)
+![image](https://user-images.githubusercontent.com/36031213/192243414-eac5feaa-97a2-4e22-87bf-abb482c8a606.png)
+
+# Analisis Data Pengguna Kompleks
+![image](https://user-images.githubusercontent.com/36031213/192243545-571aa523-88ab-435d-8bf0-7b25bfddb868.png)
+![image](https://user-images.githubusercontent.com/36031213/192243641-ae0ba06e-f04b-4a36-a10f-cac4fe048da9.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192244052-09d04a10-b187-4c7a-917a-5b355ddc5848.png)
+![image](https://user-images.githubusercontent.com/36031213/192244087-4f3f4a10-b4dc-4803-b686-4e92b71f5be1.png)
