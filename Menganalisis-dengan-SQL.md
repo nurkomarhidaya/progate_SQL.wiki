@@ -180,3 +180,20 @@ Pengelompokan? berarti saya bisa menggunakan GROUP BY untuk mengumpulkan data te
 
 ![image](https://user-images.githubusercontent.com/36031213/192244052-09d04a10-b187-4c7a-917a-5b355ddc5848.png)
 ![image](https://user-images.githubusercontent.com/36031213/192244087-4f3f4a10-b4dc-4803-b686-4e92b71f5be1.png)
+
+# Analisis Data Produk Kompleks
+Sepertinya Anda sudah bisa menggabungkan beberapa kueri untuk memperoleh beragam jenis data. Saya yakin Anda sudah memahami SQL dengan baik.
+
+Terima kasih!
+
+Ini adalah bagian terakhir latihan di pelajaran ini.
+Kueri SQL akan menjadi lebih rumit, tetapi sabarlah untuk mempelajarinya, saya yakin Anda pasti bisa menguasainya.
+
+Akan kuusahakan!
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192244389-dfec6199-0854-41dc-8f35-07e18249ebb8.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192244690-306840dd-8364-4f97-b032-622604f21d70.png)
+![image](https://user-images.githubusercontent.com/36031213/192244724-2a0cfeb3-b053-4e57-bf5a-c0dbd4809b7e.png)
+![image](https://user-images.githubusercontent.com/36031213/192244758-b52c0d0d-2136-4b9a-950b-7ff3d269d8cd.png)
