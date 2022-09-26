@@ -40,3 +40,35 @@ SELECT age, COUNT(*)
 FROM users
 GROUP BY age;
 `
+# Analisis Produk (1)
+![image](https://user-images.githubusercontent.com/36031213/192227648-79161c6b-cee8-4cd6-97e5-dba92447148c.png)
+
+# Tabel Items
+Kolom tabel items disusun sesuai contoh dikiri, dan disimpan seperti contoh dikanan. Dikolom gender, code barang untuk pria adalah 0 dan untuk wanita adalah 1. Sedangkan, untuk barang gender netral adalah 2.
+![image](https://user-images.githubusercontent.com/36031213/192227858-4b032165-f9f5-40e8-a5d8-583d6c99fe16.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192228009-fd0d6d9e-e7d4-47d1-9e48-fd070c411c6b.png)
+
+`-- dapatkan setiap nama barang unik (tanpa duplikat)
+SELECT DISTINCT(name)
+FROM items;`
+
+`/*
+dapatkan nama dan harga setiap produk dan
+tampilkan secara mengecil berdasarkan harga
+*/
+
+SELECT name, price
+FROM items
+ORDER BY price DESC;`
+
+`-- dapatkan semua baris dengan nilai string "kaos"
+SELECT *
+FROM items
+WHERE name LIKE '%kaos%';`
+
+
+
+
+
