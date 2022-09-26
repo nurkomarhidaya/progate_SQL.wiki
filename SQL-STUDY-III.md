@@ -197,6 +197,8 @@ ON players.previous_team_id = teams.id
 # Penerapan
 ![image](https://user-images.githubusercontent.com/36031213/192211386-6ba7e590-fe40-41e1-88b2-3df88c1e92eb.png)
 
+EXERCISE 1,2 and 3
+
 `SELECT name AS "nama pemain", height AS "tinggi pemain"
 FROM players
 WHERE height > (
