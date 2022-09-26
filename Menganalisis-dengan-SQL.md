@@ -51,6 +51,7 @@ Kolom tabel items disusun sesuai contoh dikiri, dan disimpan seperti contoh dika
 ![image](https://user-images.githubusercontent.com/36031213/192228009-fd0d6d9e-e7d4-47d1-9e48-fd070c411c6b.png)
 
 `-- dapatkan setiap nama barang unik (tanpa duplikat)
+
 SELECT DISTINCT(name)
 FROM items;`
 
@@ -64,6 +65,7 @@ FROM items
 ORDER BY price DESC;`
 
 `-- dapatkan semua baris dengan nilai string "kaos"
+
 SELECT *
 FROM items
 WHERE name LIKE '%kaos%';`
