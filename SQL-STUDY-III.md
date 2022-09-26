@@ -184,11 +184,11 @@ JOIN adalah statement SQL tunggal yang dapat digunakan lebih dari sekali. Perhat
 ![image](https://user-images.githubusercontent.com/36031213/192210522-3aca53a4-cfbd-45be-8d83-db2c9b20c109.png)
 
 ![image](https://user-images.githubusercontent.com/36031213/192210828-aeea6b06-5958-470f-8595-ad6040fed2ed.png)
-``
-SELECT *
+
+`SELECT *
 FROM players
 JOIN countries
 ON players.country_id = countries.id
 LEFT JOIN teams
 ON players.previous_team_id = teams.id
-;
+;`
