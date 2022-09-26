@@ -71,6 +71,74 @@ FROM items
 WHERE name LIKE '%kaos%';`
 
 
+# Analisis Produk (2)
+Sepertinya kamu sudah menyelesaikan proses analisis produk.
+
+Sudah!
+Sekarang saya mau melihat berapa banyak laba dari setiap barang yang terjual!
+
+Bagus sekali.
+Untuk melakukannya, kamu harus menggunakan operator aritmatika.
+Biar saya jelaskan dalam slide berikutnya!
+
+# Menghitung Laba per Barang
+Laba untuk setiap barang terjual dapat dihitung dengan rumus:
+harga barang - biaya barang.
+Saat menulisnya dalam code, seperti dalam contoh disebelah kanan, kamu bisa mengurangi nilai kolom cost dari kolom price untuk mendapatkan nilai laba.
+
+![image](https://user-images.githubusercontent.com/36031213/192229755-9e0d31a5-2fec-4275-afae-9086bff6e826.png)
+
+# Fungsi Agregat & Operator Aritmetika
+Fungsi agregat seperti **MAX, MIN, SUM, dan AVG** dapat digabungkan dengan empat operator aritmatik seperti contoh di bawah ini. Dengan menggabungkan hitungan laba dan margin laba, kamu bisa menentukan produk dengan laba tertinggi atau menghitung laba rata-rata untuk semua produk.
+
+# ORDER BY & Operator Aritmetika
+ORDER BY juga dapat digunakan dengan ke empat operator aritmatika seperti yang di tunjukkan di bawah. Menggunakannya dengan laba yang telah dihitung, Anda dapat menyusun data laba tersebut secara menurun atau menaik.
+
+![image](https://user-images.githubusercontent.com/36031213/192230206-99b89738-788d-48f2-96a4-d12eec32ddf8.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192230321-d9f78724-34e6-406d-b238-04bd04644511.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192234584-4841acce-4862-4213-a5b7-f1f42f321e5a.png)
+![image](https://user-images.githubusercontent.com/36031213/192234638-78da9bb4-6d29-4fc5-a33e-d8882063ae40.png)
+![image](https://user-images.githubusercontent.com/36031213/192234671-a82d034a-7803-4b19-a4de-deac30758719.png)
+
+# Analisis Produk (3)
+Jaket kulit nampaknya yang paling menguntungkan!
+
+Benarkah?
+Terima kasih, Ken!
+Sekarang, ayo coba bandingkan produk baru kita, hoodie abu-abu dengan barang lainnya. Untuk menyelesaikan tugas ini kamu harus menggunakan subkueri.
+
+Subkueri. . . . Hmm, mungkin saya akan menggunakan Slide Library untuk merefresh pengetahuanku!
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192234919-635b379d-87f3-4173-9512-a69040100944.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192236031-a3e66366-216f-431c-a831-aabee410787b.png)
+![image](https://user-images.githubusercontent.com/36031213/192236093-5f95f925-725d-4da4-9b5e-79195bcb8149.png)
+
+`-- dapatkan semua produk yang harganya lebih tinggi dari harga "hoodie abu-abu"
+SELECT name, price
+FROM items
+WHERE price > (
+  SELECT price
+  FROM items
+  WHERE name = "hoodie abu-abu"
+);
+`
+
+`
+-- dapatkan semua produk yang labanya lebih tinggi dari laba "hoodie abu-abu"
+SELECT name, price - cost
+FROM items
+WHERE price <= 70 AND price - cost > (
+  SELECT price - cost
+  FROM items
+  WHERE name = "hoodie abu-abu"
+);
+`
+
 
 
 
