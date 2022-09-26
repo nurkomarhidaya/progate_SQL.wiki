@@ -128,3 +128,23 @@ Tidak perlu khawatir, Ken. Ada method untuk menentukan kolom dengan nama yang sa
 # Menentukan Kolom Bernama Sama di Beberapa Tabel (1)
 Jika terdapat nama kolom yang sama di lebih dari satu tabel, nama tersebut harus ditentukan dengan: table_name.column.name. Di bawah ini adalah contoh kolom name yang terdapat di beberapa tabel.
 ![image](https://user-images.githubusercontent.com/36031213/192201983-7a68133a-596f-40a9-8370-4e1fa58b64f7.png)
+
+Menentukan Kolom Bernama Sama di Beberapa Tabel (2)
+Syntax _table_name.column_name_ juga bisa ada di klausa _WHERE_. Saat menangani beberapa tabel, penting untuk diingat bahwa mungkin terdapat nama kolom yang sama di tabel yang berbeda
+![image](https://user-images.githubusercontent.com/36031213/192203185-f7d00e45-b350-4daf-ab21-4b7e28bf3261.png)
+
+# Alur Pengerjaan Code
+Coba periksa alur pengerjaan statement SQL. Perhatikan bahwa FROM & JOIN dijalankan diawal karena tabel harus dibentuk sebelum pencarian SQL dapat dijalankan.
+![image](https://user-images.githubusercontent.com/36031213/192203273-23eb997f-eaf4-498c-ac70-49276db58e30.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192203503-96d61d2a-485a-434a-9d4a-9e1052ac64c7.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192206307-8e8897e9-3a8a-46d0-aa01-855b09bf6d9f.png)
+![image](https://user-images.githubusercontent.com/36031213/192206334-7f01cc5b-eca3-42a4-a754-088bb82b0dab.png)
+
+# Tabel teams (1)
+![image](https://user-images.githubusercontent.com/36031213/192206418-683c71a8-f28a-4ff6-bfe9-e41af104dc8c.png)
+
+# Tabel teams (2)
+![image](https://user-images.githubusercontent.com/36031213/192206593-1c1824ae-33b1-48e6-b202-d129555f9aaa.png)
