@@ -110,3 +110,21 @@ Dalam contoh di bawah bagian kanan, _country_id_ tabel _players_ dan _id_ tabel 
 # Perintah Eksekusi untuk JOIN
 Seperti yang ditampilkan contoh dibawah ini, jika statement SQL berisi klausa JOIN, JOIN akan dijalankan terlebih dahulu. Berikutnya, SELECT akan dijalankan di tabel gabungan.
 ![image](https://user-images.githubusercontent.com/36031213/192200334-2938efb6-5814-4f5c-91b1-e6993c106d25.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192201447-2c4673fb-0d36-4c64-bcdf-b93f0a45e072.png)
+![image](https://user-images.githubusercontent.com/36031213/192201830-79db62f5-cd44-435f-a3bb-e97a2970192d.png)
+
+# Mendapatkan Data dengan JOIN
+JOIN memang sangat berguna! Saya ingin menggunakannya lebih sering! 
+
+Semangat yang bagus!
+Apakah Anda melihat ada dua kolom name di tabel yang digabungkan?
+
+Ya! Itu akan sangat membingungkan saat harus mendapatkan baris dari hanya salah satu kolom name. 
+
+Tidak perlu khawatir, Ken. Ada method untuk menentukan kolom dengan nama yang sama beberapa tabel. 
+
+# Menentukan Kolom Bernama Sama di Beberapa Tabel (1)
+Jika terdapat nama kolom yang sama di lebih dari satu tabel, nama tersebut harus ditentukan dengan: table_name.column.name. Di bawah ini adalah contoh kolom name yang terdapat di beberapa tabel.
+![image](https://user-images.githubusercontent.com/36031213/192201983-7a68133a-596f-40a9-8370-4e1fa58b64f7.png)
