@@ -38,3 +38,6 @@ Jika statement SQL mencakup subkueri, code subkueri-nya akan dijalankan terlebih
 ![image](https://user-images.githubusercontent.com/36031213/192176886-1a1f4335-1d63-4ea4-9a85-7f777c61e60f.png)
 
 ![image](https://user-images.githubusercontent.com/36031213/192176917-d2bff2b6-f07d-4579-87e8-dd516ef44b88.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192195063-1cc6a12a-feab-4b01-8ec5-e69c773929f4.png)
+![image](https://user-images.githubusercontent.com/36031213/192195076-3c44d23b-59e3-4549-9e95-1fa2926b27bd.png)
