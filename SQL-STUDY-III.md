@@ -148,3 +148,13 @@ Coba periksa alur pengerjaan statement SQL. Perhatikan bahwa FROM & JOIN dijalan
 
 # Tabel teams (2)
 ![image](https://user-images.githubusercontent.com/36031213/192206593-1c1824ae-33b1-48e6-b202-d129555f9aaa.png)
+
+# Memasukan Baris NULL
+Saat menggunakan **JOIN**, pengerjaan code dijalankan berdasarkan tabel yang ditentukan dengan **FROM**. Namun, baris dengan nilai foreign key NULL, seperti yang ditampilkan contoh di bawah ini, tidak akan ditampilkan di hasil yang dijalankan.
+![image](https://user-images.githubusercontent.com/36031213/192206855-820763d1-a06b-4d1c-941c-f6c5192b5e39.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192206916-45eb4ae8-afdd-4e5f-a676-077116310e78.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192209374-f7bff3bb-d584-4b49-8549-83fe7aacf311.png)
+![image](https://user-images.githubusercontent.com/36031213/192209409-b04a1c89-48ad-4ebc-86e8-9b6fb6b48db5.png)
