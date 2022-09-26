@@ -138,6 +138,7 @@ WHERE price <= 70 AND price - cost > (
   WHERE name = "hoodie abu-abu"
 );
 `
+# Menganalisis Data Penjualan
 
 
 
