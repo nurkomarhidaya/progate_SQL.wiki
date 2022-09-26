@@ -158,3 +158,37 @@ Saat menggunakan **JOIN**, pengerjaan code dijalankan berdasarkan tabel yang dit
 
 ![image](https://user-images.githubusercontent.com/36031213/192209374-f7bff3bb-d584-4b49-8549-83fe7aacf311.png)
 ![image](https://user-images.githubusercontent.com/36031213/192209409-b04a1c89-48ad-4ebc-86e8-9b6fb6b48db5.png)
+
+# Perbandingan dengan NULL
+![image](https://user-images.githubusercontent.com/36031213/192209597-bd72233f-b30e-4393-a840-63b6929a259e.png)
+
+# LEFT JOIN
+Menggunakan LEFT JOIN Anda bisa mendapatkan semua data tabel yang ditentukan di klausa FROM. Baris dengan nilai foreign key NULL juga akan ditampilkan dihasil yang dijalankan, sebagai NULL.
+![image](https://user-images.githubusercontent.com/36031213/192209720-a3ba47a6-3311-40fe-8edf-9a42efb08dd6.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192209845-3efa6c79-b986-4068-94a2-21b51889b799.png)
+![image](https://user-images.githubusercontent.com/36031213/192210200-6b873de8-daf5-475b-8e95-eb95aad15ea1.png)
+![image](https://user-images.githubusercontent.com/36031213/192210231-bfe7098f-8b24-4347-82cc-51aff362370e.png)
+
+# Menggabungkan 3 Tabel atau Lebih
+Penggabungan tabel memang sangat berguna! Saya penasaran, dapatkah saya menggabungkan 3 tabel sekaligus?
+
+Tentu saja! Anda dapat menggabungkan banyak tabel menggunakan JOIN berulang kali!
+
+# JOIN dengan Beberapa Tabel
+JOIN adalah statement SQL tunggal yang dapat digunakan lebih dari sekali. Perhatikan bahwa, meskipun Anda menggunakan JOIN lebih dari satu kali, Anda hanya perlu menulis FROM satu kali.
+![image](https://user-images.githubusercontent.com/36031213/192210460-7e8232d1-49cf-44bf-80b7-d851683f00cf.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192210522-3aca53a4-cfbd-45be-8d83-db2c9b20c109.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192210828-aeea6b06-5958-470f-8595-ad6040fed2ed.png)
+``
+SELECT *
+FROM players
+JOIN countries
+ON players.country_id = countries.id
+LEFT JOIN teams
+ON players.previous_team_id = teams.id
+;
