@@ -34,3 +34,7 @@ Anda dapat membuat subkueri dengan meletakkannya dalam tanda kurung, seperti di 
 ![image](https://user-images.githubusercontent.com/36031213/192082671-88e84699-e27e-49bc-8a7f-dba9c248d546.png)
 
 # Alur Menjalankan Code
+Jika statement SQL mencakup subkueri, code subkueri-nya akan dijalankan terlebih dahulu sebelum bagian luar statement SQL-nya, seperti contoh di bawah ini.
+![image](https://user-images.githubusercontent.com/36031213/192176886-1a1f4335-1d63-4ea4-9a85-7f777c61e60f.png)
+
+![image](https://user-images.githubusercontent.com/36031213/192176917-d2bff2b6-f07d-4579-87e8-dd516ef44b88.png)
