@@ -59,3 +59,8 @@ Berhati-hatilah! Jika Anda tidak menentukan data yang ingin Anda hapus secara sp
 # Empat Statement
 Ayo tinjau ke-empat klausa yang baru kita pelajari dalam pelajaran ini. Ketika menjalankan klausa _UPDATE_ dan _DELETE_, Anda harus selalu menggunakan _WHERE_ untuk menspesifikasikan data yang akan diproses.
 ![image](https://user-images.githubusercontent.com/36031213/192485713-cad15c8d-42b4-45a0-816a-8c339a428638.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192488294-dde7d21b-0a85-4046-89ec-86545019a946.png)
+![image](https://user-images.githubusercontent.com/36031213/192488352-a7b0cd8b-f92d-43c6-99ef-5a53cb02cb39.png)
+
