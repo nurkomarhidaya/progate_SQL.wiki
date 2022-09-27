@@ -48,3 +48,14 @@ Klausa _DELETE_ digunakan untuk menghapus data. Sama seperti _UPDATE_, data yang
 # Poin Penting untuk DELETE
 Berhati-hatilah! Jika Anda tidak menentukan data yang ingin Anda hapus secara spesifik dengan menggunakan _WHERE_, semua data Anda di dalam tabel tersebut akan dihapus.
 ![image](https://user-images.githubusercontent.com/36031213/192484253-6f485a89-f621-417a-a5af-6b65f98bda6a.png)
+
+#Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192485017-fa299beb-f60d-4f30-a0bc-edef68cf9c8e.png)
+![image](https://user-images.githubusercontent.com/36031213/192485198-d84e66f5-d036-456a-bb4d-fb49a5d6673b.png)
+
+# Meninjau Empat Klausa
+![image](https://user-images.githubusercontent.com/36031213/192485325-1c5772d6-1fa7-4ae8-a18b-fee9d03a6edb.png)
+
+# Empat Statement
+Ayo tinjau ke-empat klausa yang baru kita pelajari dalam pelajaran ini. Ketika menjalankan klausa _UPDATE_ dan _DELETE_, Anda harus selalu menggunakan _WHERE_ untuk menspesifikasikan data yang akan diproses.
+![image](https://user-images.githubusercontent.com/36031213/192485713-cad15c8d-42b4-45a0-816a-8c339a428638.png)
