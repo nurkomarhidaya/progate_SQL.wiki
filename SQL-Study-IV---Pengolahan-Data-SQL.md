@@ -11,3 +11,7 @@ Klausa INSERT digunakan ketika memasukkan catatan baru ke dalam tabel.
 # AUTO INCREMENT
 Dalam banyak kasus, kolom _id_ di SQL akan menggunakan fitur AUTO INCREMENT. Ketika data baru ditambahkan ke dalam tabel, _AUTO INCREMENT_ akan menambahkan id data-data baru tersebut secara otomatis.
 ![image](https://user-images.githubusercontent.com/36031213/192479378-c373aeea-30c8-41a7-873b-4c1e88f74a07.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192480457-4abad554-f559-48d4-b15d-ba918e5a12a3.png)
+![image](https://user-images.githubusercontent.com/36031213/192480490-3e8bbacc-06f4-4c2e-b180-0b5c9bcfc4de.png)
