@@ -1,0 +1,2 @@
+Dalam pelajaran ini, kita akan mempelajari syntax yang digunakan untuk menambahkan, memperbarui, dan menghapus data.
+Method pemrosesan data ini digunakan dalam semua layanan web, seperti toko online dan media sosial.
