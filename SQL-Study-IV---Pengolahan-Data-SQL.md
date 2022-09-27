@@ -14,4 +14,4 @@ Dalam banyak kasus, kolom _id_ di SQL akan menggunakan fitur AUTO INCREMENT. Ket
 
 # Penerapan
 ![image](https://user-images.githubusercontent.com/36031213/192480457-4abad554-f559-48d4-b15d-ba918e5a12a3.png)
-![image](https://user-images.githubusercontent.com/36031213/192480490-3e8bbacc-06f4-4c2e-b180-0b5c9bcfc4de.png)
+![image](https://user-images.githubusercontent.com/36031213/192481185-74f2d474-9236-48c2-b436-1fcb14efc511.png)
