@@ -33,3 +33,18 @@ Harap di ingat, Jika Anda tidak menentukan data yang ingin Anda perbarui menggun
 # Sebelum Menjalankan UPDATE
 Data sebelumnya tidak dapat didapatkan setelah menjalankan kueri UPDATE. Karena itu, Anda harus membiasakan untuk menjalankan SELECT sekali sebelumnya guna mengonfirmasi data yang akan Anda proses.
 ![image](https://user-images.githubusercontent.com/36031213/192482065-9c7eac6d-ace7-4f52-ab15-d24e2db292e6.png)
+
+# Penerapan
+![image](https://user-images.githubusercontent.com/36031213/192483483-1e6281f1-8046-4b37-997e-28a4abc25ee9.png)
+![image](https://user-images.githubusercontent.com/36031213/192483530-c23dc93e-b514-423e-9e94-101501d21ed8.png)
+
+# Bagaimana dengan Data yang Tidak Diperlukan
+![image](https://user-images.githubusercontent.com/36031213/192483657-14c01458-e257-494f-a91a-39592b52f13d.png)
+
+# DELETE
+Klausa _DELETE_ digunakan untuk menghapus data. Sama seperti _UPDATE_, data yang telah di hapus tidak dapat dipulihkan kembali, jadi mari kita pastikan data yang ingin kita hapus terlebih dahulu dengan menggunakan _SELECT_.
+![image](https://user-images.githubusercontent.com/36031213/192484073-d9d77216-143e-46da-8000-d2a873632ea2.png)
+
+# Poin Penting untuk DELETE
+Berhati-hatilah! Jika Anda tidak menentukan data yang ingin Anda hapus secara spesifik dengan menggunakan _WHERE_, semua data Anda di dalam tabel tersebut akan dihapus.
+![image](https://user-images.githubusercontent.com/36031213/192484253-6f485a89-f621-417a-a5af-6b65f98bda6a.png)
