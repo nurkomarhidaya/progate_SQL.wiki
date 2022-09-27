@@ -64,3 +64,4 @@ Ayo tinjau ke-empat klausa yang baru kita pelajari dalam pelajaran ini. Ketika m
 ![image](https://user-images.githubusercontent.com/36031213/192488294-dde7d21b-0a85-4046-89ec-86545019a946.png)
 ![image](https://user-images.githubusercontent.com/36031213/192488352-a7b0cd8b-f92d-43c6-99ef-5a53cb02cb39.png)
 
+[Sertifikat](https://progate.com/course_certificate/e5f4e9c4riv3hj)
